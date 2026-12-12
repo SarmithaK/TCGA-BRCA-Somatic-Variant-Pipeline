@@ -25,7 +25,7 @@ A computational workflow for exploring and characterizing somatic single-nucleot
 
 ## 🛠 Tools & Stack
 - **Language:** Python
-- **Libraries/Modules:** Data structures, tabular exploration, and sequence handling
+- **Libraries/Modules:** `pandas`, `matplotlib`, `seaborn` (tabular filtering, somatic variant aggregation, and publication-style visualization)
 - **Platforms & Portals:** TCGA GDC Data Portal, UCSC Genome Browser / Ensembl
 - **Environment:** Jupyter Notebook, VS Code
 
